@@ -1,5 +1,7 @@
-
+### **Neural Networks**
+*[Neural Network Simplified - Andrej Karpathy ](http://karpathy.github.io/neuralnets/)
 ### **Recurrent Neural Networks**
 * [RNN Effectiveness - Andrej Karpathy](http://karpathy.github.io/2015/05/21/rnn-effectiveness/)
 * [RNN in Tensorflow](https://r2rt.com/recurrent-neural-networks-in-tensorflow-i.html)
 * [Understanding LSTMs](http://colah.github.io/posts/2015-08-Understanding-LSTMs/)
+* [Augmented RNNs] (https://distill.pub/2016/augmented-rnns/)
