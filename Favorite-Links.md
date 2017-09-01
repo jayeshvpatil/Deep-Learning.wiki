@@ -7,5 +7,5 @@
 * [Augmented RNNs](https://distill.pub/2016/augmented-rnns/)
 * [Ultimate Guide to RNNs](https://ayearofai.com/rohan-lenny-3-recurrent-neural-networks-10300100899b)
 
-### ** Others **
+### **Others**
 * [Word2Vec - Skip Gram Model](http://mccormickml.com/2016/04/19/word2vec-tutorial-the-skip-gram-model/)
